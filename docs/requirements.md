@@ -1,13 +1,13 @@
-#student course registration system 
+# student course registration system 
 
-# 1. project overview 
+## 1. project overview 
 
 the student course registration system is designed to help university student register for courses while ensuring that academic requirements and scheduling constraints are satisfied.
 
 ## 2. system actors
 
 ### student 
--view available course and section.
+- view available course and section.
 - Register for eligible course sections.
 - View registered courses and schedules.
 
