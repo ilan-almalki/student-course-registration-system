@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="‫الصفحة-1‬" id="1-YfmaqaXD4ejbY80t86">
+    <mxGraphModel dx="2575" dy="4912" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="no3hjG41AfVl3mGAVlV4-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;labelBackgroundColor=none;rounded=0;labelPosition=center;verticalLabelPosition=top;align=center;verticalAlign=bottom;fillColor=light-dark(#808080,#808080);fontColor=#ffffff;strokeColor=#006EAF;labelPerimeter=1;fontSize=18;" value="&lt;h5 style=&quot;text-align: justify; color: light-dark(rgb(0, 0, 0), rgb(237, 237, 237)); font-family: &amp;quot;Segoe UI&amp;quot;; line-height: 297.306px;&quot;&gt;&lt;font style=&quot;line-height: 296.8px; font-size: 25px;&quot;&gt;Student Course Registration System&lt;/font&gt;&lt;/h5&gt;" vertex="1">
+          <mxGeometry height="1010" width="1010" x="340" y="-2550" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-23" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;fontColor=default;strokeWidth=4;endArrow=none;endFill=0;" target="no3hjG41AfVl3mGAVlV4-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-33" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;endArrow=none;endFill=0;" target="no3hjG41AfVl3mGAVlV4-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="yzJDgnAF-CbCjJXJo77z-6" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;endArrow=none;endFill=0;" target="no3hjG41AfVl3mGAVlV4-20">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="-2330" />
+              <mxPoint x="380" y="-2165" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;labelBackgroundColor=none;rounded=0;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; white-space: normal; font-family: &amp;quot;Segoe UI&amp;quot;; line-height: 20px;&quot;&gt;&lt;strong style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Student&lt;/font&gt;&lt;/strong&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="340" width="210" x="20" y="-2500" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-30" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;endArrow=none;endFill=0;" target="no3hjG41AfVl3mGAVlV4-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-31" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;endArrow=none;endFill=0;" target="no3hjG41AfVl3mGAVlV4-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-32" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;strokeWidth=4;endArrow=none;endFill=0;" target="no3hjG41AfVl3mGAVlV4-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-8" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;labelBackgroundColor=none;rounded=0;fillColor=#1ba1e2;fontColor=#ffffff;strokeColor=#006EAF;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; white-space: normal; font-family: &amp;quot;Segoe UI&amp;quot;; line-height: 20px;&quot;&gt;&lt;strong style=&quot;&quot;&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Administrator&lt;/font&gt;&lt;/strong&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="340" width="220" x="1390" y="-2015" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-15" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;rounded=0;fillColor=#0050ef;fontColor=light-dark(#000000,#000000);strokeColor=#001DBC;" value="&lt;span style=&quot;background-color: transparent; font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp;View Available Courses&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="210" x="530" y="-2500" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-18" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;rounded=0;fillColor=#0050ef;fontColor=light-dark(#000000,#000000);strokeColor=#001DBC;" value="&lt;span style=&quot;background-color: transparent; font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Manage Section Capacity&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="100" width="200" x="880" y="-1780" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-19" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;rounded=0;fillColor=#0050ef;fontColor=light-dark(#000000,#000000);strokeColor=#001DBC;" value="&lt;span style=&quot;font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit; background-color: transparent;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Create New Sections&amp;nbsp;&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="250" x="920" y="-1670" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;rounded=0;fillColor=#0050ef;fontColor=light-dark(#000000,#000000);strokeColor=#001DBC;" value="&lt;span style=&quot;background-color: transparent; font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;View Registered Schedule&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="210" x="520" y="-2220" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-41" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="no3hjG41AfVl3mGAVlV4-38">
+          <mxGeometry relative="1" x="-0.1545" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-44" connectable="0" parent="no3hjG41AfVl3mGAVlV4-41" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; white-space: normal; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;include&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2545" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-43" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=1;exitX=1;exitY=1;exitDx=0;exitDy=0;" target="no3hjG41AfVl3mGAVlV4-39">
+          <mxGeometry relative="1" x="-0.0469" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-46" connectable="0" parent="no3hjG41AfVl3mGAVlV4-43" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; white-space: normal; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;include&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.2821" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-21" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;rounded=0;fillColor=#0050ef;fontColor=light-dark(#000000,#000000);strokeColor=#001DBC;" value="&lt;span style=&quot;font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit; background-color: transparent;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp;Register for Sections&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="180" x="647" y="-2370" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-22" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;labelBackgroundColor=none;rounded=0;fillColor=#0050ef;fontColor=light-dark(#000000,#000000);strokeColor=#001DBC;" value="&lt;span style=&quot;background-color: transparent; font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;&amp;nbsp;Manage Sections&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="220" x="800" y="-1900" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-37" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#647687;strokeColor=#314354;fontColor=light-dark(#000000,#000000);" value="&lt;span style=&quot;font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit; background-color: transparent;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Check Section Capacity&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="1020" y="-2520" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-38" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#647687;fontColor=light-dark(#000000,#000000);strokeColor=#314354;" value="&lt;span style=&quot;font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit; background-color: transparent;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Check Schedule Conflicts&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="130" x="1120" y="-2440" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-39" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#647687;fontColor=light-dark(#000000,#000000);strokeColor=#314354;" value="&lt;span style=&quot;background-color: transparent; font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit;&quot;&gt;&lt;font style=&quot;font-size: 15px;&quot;&gt;Validate Prerequisites&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="150" x="1160" y="-2355" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-42" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;flowAnimation=1;exitX=1;exitY=0;exitDx=0;exitDy=0;" target="no3hjG41AfVl3mGAVlV4-37">
+          <mxGeometry relative="1" x="-0.0669" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-45" connectable="0" parent="no3hjG41AfVl3mGAVlV4-42" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; white-space: normal; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;include&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.1038" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-51" edge="1" parent="1" source="no3hjG41AfVl3mGAVlV4-50" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;dashed=1;endArrow=block;endFill=0;" target="no3hjG41AfVl3mGAVlV4-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-52" connectable="0" parent="no3hjG41AfVl3mGAVlV4-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; white-space: normal; font-family: &amp;quot;Segoe UI&amp;quot;; font-size: 14px; line-height: 20px;&quot;&gt;extend&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.7495" y="2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-53" connectable="0" parent="no3hjG41AfVl3mGAVlV4-51" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="&lt;div style=&quot;color: rgb(0, 0, 0); text-align: start; white-space: normal; font-family: &amp;quot;Segoe UI&amp;quot;; line-height: 20px;&quot;&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;Section full or schedule conflict&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="0.434" y="-3" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="no3hjG41AfVl3mGAVlV4-50" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#647687;fontColor=light-dark(#000000,#000000);strokeColor=#314354;" value="&lt;span style=&quot;background-color: transparent; font-family: &amp;quot;Segoe UI&amp;quot;; text-align: start; text-decoration-line: inherit;&quot;&gt;&lt;font style=&quot;font-size: 16px;&quot;&gt;Suggest Alternative Sections&lt;/font&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="140" x="1060" y="-2240" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
